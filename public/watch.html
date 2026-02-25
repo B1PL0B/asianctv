@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- seo-meta-optimizer: Fallback; JS overrides with episode title -->
+  <title>Watch Episode Online Free – AsianCTV</title>
+  <meta id="meta-description" name="description"
+    content="Watch Asian drama episodes online free with English subtitles on AsianCTV. Stream Korean & Chinese dramas in HD. No registration needed.">
+  <meta name="robots" content="index, follow">
+  <link id="canonical-tag" rel="canonical" href="https://asianctv.net/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="video.episode">
+  <meta property="og:site_name" content="AsianCTV">
+  <meta id="og-title" property="og:title" content="Watch Episode Online – AsianCTV">
+  <meta id="og-description" property="og:description"
+    content="Watch Asian drama episodes free with English subtitles on AsianCTV.">
+  <meta id="og-url" property="og:url" content="https://asianctv.net/">
+  <meta id="og-image" property="og:image" content="https://asianctv.net/og-image.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta id="tw-title" name="twitter:title" content="Watch Episode Online – AsianCTV">
+  <meta id="tw-description" name="twitter:description"
+    content="Free Asian drama episode streaming. Korean, Chinese & Thai dramas with English subtitles.">
+  <meta id="tw-image" name="twitter:image" content="https://asianctv.net/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+
+  <!-- BreadcrumbList + TVEpisode schema (populated by watch.js) -->
+  <script id="schema-breadcrumb" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asianctv.net/" },
+      { "@type": "ListItem", "position": 2, "name": "Drama", "item": "https://asianctv.net/" },
+      { "@type": "ListItem", "position": 3, "name": "Episode", "item": "https://asianctv.net/" }
+    ]
+  }
+  </script>
+  <script id="schema-tvepisode" type="application/ld+json">{}</script>
+</head>
+
+<body class="bg-primary text-gray-200 font-sans antialiased selection:bg-accent-to selection:text-white pb-20">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-50 glass-navbar transition-all duration-300" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="/" class="flex items-center gap-2" aria-label="AsianCTV Home">
+          <span class="text-3xl font-extrabold tracking-tighter text-white">Asian<span
+              class="gradient-text">CTV</span></span>
+        </a>
+        <a href="javascript:history.back()"
+          class="text-gray-400 hover:text-white transition-colors flex items-center gap-2" aria-label="Go back">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18">
+            </path>
+          </svg>
+          Back
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="watch-container" class="pt-24 min-h-screen max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col items-center justify-center py-40">
+      <div class="w-16 h-16 border-4 border-t-accent-to border-accent-from/20 rounded-full animate-spin"
+        aria-hidden="true"></div>
+      <p class="mt-6 text-gray-400 text-lg">Loading Video Player...</p>
+    </div>
+  </div>
+
+  <footer
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-gray-500 text-sm">
+    <p>&copy; 2026 AsianCTV — Free Asian Drama Streaming.</p>
+    <nav aria-label="Footer navigation" class="flex gap-6 mt-4 md:mt-0">
+      <a href="/" class="hover:text-gray-300 transition-colors">Home</a>
+      <a href="/search" class="hover:text-gray-300 transition-colors">Search</a>
+    </nav>
+  </footer>
+
+  <script src="/js/watch.js"></script>
+</body>
+
+</html>

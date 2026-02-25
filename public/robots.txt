@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Block common crawlers from hitting API endpoints
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+Sitemap: https://asianctv.net/sitemap.xml

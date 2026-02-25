@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage: highest priority, updates daily -->
+  <url>
+    <loc>https://asianctv.net/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Search page -->
+  <url>
+    <loc>https://asianctv.net/search</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!--
+    NOTE: Drama detail pages (/drama-detail/{slug}) and episode pages
+    ({slug}-episode-{n}.html) are dynamically generated from the upstream
+    source. To include them in a sitemap, generate a dynamic sitemap endpoint
+    at /api/sitemap that fetches the full drama catalog and outputs XML.
+    Example URL pattern: https://asianctv.net/drama-detail/goblin-2016
+  -->
+
+</urlset>

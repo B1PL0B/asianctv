@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #0d1117;
+    --color-surface: rgba(22, 27, 34, 0.6);
+    --color-surface-hover: rgba(32, 38, 48, 0.8);
+    --color-border: rgba(255, 255, 255, 0.1);
+    --color-accent-from: #00C6FF;
+    --color-accent-to: #0072FF;
+
+    --font-sans: 'Outfit', sans-serif;
+
+    --animate-fade-in: fade-in 0.5s ease-out forwards;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@layer utilities {
+    .glass-panel {
+        @apply bg-surface backdrop-blur-xl border border-border;
+    }
+
+    .glass-navbar {
+        @apply bg-[#0d1117]/80 backdrop-blur-xl border-b border-white/5;
+    }
+
+    .gradient-text {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-from to-accent-to;
+    }
+
+    .btn-primary {
+        @apply bg-gradient-to-r from-accent-from to-accent-to text-white rounded-full font-bold shadow-lg shadow-accent-from/40 hover:shadow-xl hover:shadow-accent-from/60 transition-all duration-300 px-6 py-3;
+    }
+}

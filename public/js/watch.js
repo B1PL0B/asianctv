@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const pageDesc = data.title
                     ? `Watch ${data.title} online free with English subtitles on AsianCTV. Stream this Asian drama episode in HD. No registration needed.`
                     : 'Watch Asian drama episodes free with English subtitles on AsianCTV.';
-                const pageUrl = `https://asianctv.net${window.location.pathname}`;
+                const pageUrl = `https://asianctv.pages.dev${window.location.pathname}`;
 
                 document.title = pageTitle;
                 document.querySelector('#meta-description')?.setAttribute('content', pageDesc);
@@ -38,8 +38,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     "@context": "https://schema.org",
                     "@type": "BreadcrumbList",
                     "itemListElement": [
-                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asianctv.net/" },
-                        { "@type": "ListItem", "position": 2, "name": (data.title || 'Drama').replace(/\s*Episode\s*\d+.*/i, ''), "item": `https://asianctv.net${dramaPath}` },
+                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asianctv.pages.dev/" },
+                        { "@type": "ListItem", "position": 2, "name": (data.title || 'Drama').replace(/\s*Episode\s*\d+.*/i, ''), "item": `https://asianctv.pages.dev${dramaPath}` },
                         { "@type": "ListItem", "position": 3, "name": data.title || 'Episode', "item": pageUrl }
                     ]
                 };
@@ -57,9 +57,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     "partOfSeries": {
                         "@type": "TVSeries",
                         "name": (data.title || '').replace(/\s*Episode\s*\d+.*/i, '').trim(),
-                        "url": `https://asianctv.net${dramaPath}`
+                        "url": `https://asianctv.pages.dev${dramaPath}`
                     },
-                    "publisher": { "@type": "Organization", "name": "AsianCTV", "url": "https://asianctv.net" }
+                    "publisher": { "@type": "Organization", "name": "AsianCTV", "url": "https://asianctv.pages.dev" }
                 };
                 const tvScript = document.getElementById('schema-tvepisode');
                 if (tvScript) tvScript.textContent = JSON.stringify(tvEpisode);

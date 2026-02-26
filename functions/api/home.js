@@ -2,7 +2,7 @@ export async function onRequest(context) {
     const parsedUrl = new URL(context.request.url);
     const offset = parseInt(parsedUrl.searchParams.get('offset') || '0', 10);
     const limit = parseInt(parsedUrl.searchParams.get('limit') || '20', 10);
-    const url = 'https://asianctv.net/recently-added';
+    const url = 'https://asianctv.pages.dev/recently-added';
 
     const HEADERS = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36',
@@ -18,7 +18,7 @@ export async function onRequest(context) {
         // For page 2+, we need a real session cookie from the site.
         // Fetch page 1 first to harvest whatever cookies are set, then replay them.
         if (offset > 0) {
-            const seedRes = await fetch('https://asianctv.net/recently-added', {
+            const seedRes = await fetch('https://asianctv.pages.dev/recently-added', {
                 redirect: 'follow',
                 headers: HEADERS,
             });
@@ -35,7 +35,7 @@ export async function onRequest(context) {
             headers: {
                 ...HEADERS,
                 ...(offset > 0 ? {
-                    'Referer': 'https://asianctv.net/recently-added',
+                    'Referer': 'https://asianctv.pages.dev/recently-added',
                     'Cookie': cookies,
                 } : {}),
             }

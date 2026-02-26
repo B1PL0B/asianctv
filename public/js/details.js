@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // ── seo-meta-optimizer + seo-structure-architect ──────────────
                 const pageTitle = `${data.title} – Watch Free Online | AsianCTV`;
                 const pageDesc = `Watch ${data.title} online free with English subtitles on AsianCTV. Stream all episodes of this Asian drama in HD. Updated daily.`;
-                const pageUrl = `https://asianctv.net${window.location.pathname}`;
+                const pageUrl = `https://asianctv.pages.dev${window.location.pathname}`;
 
                 document.title = pageTitle;
 
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     "@context": "https://schema.org",
                     "@type": "BreadcrumbList",
                     "itemListElement": [
-                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asianctv.net/" },
+                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asianctv.pages.dev/" },
                         { "@type": "ListItem", "position": 2, "name": data.title, "item": pageUrl }
                     ]
                 };
@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     "description": data.description || `Watch ${data.title} online free with English subtitles on AsianCTV.`,
                     "inLanguage": "en",
                     "numberOfEpisodes": data.episodes ? data.episodes.length : undefined,
-                    "publisher": { "@type": "Organization", "name": "AsianCTV", "url": "https://asianctv.net" }
+                    "publisher": { "@type": "Organization", "name": "AsianCTV", "url": "https://asianctv.pages.dev" }
                 };
                 const tvScript = document.getElementById('schema-tvseries');
                 if (tvScript) tvScript.textContent = JSON.stringify(tvSeries);

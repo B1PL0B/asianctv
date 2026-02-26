@@ -6,7 +6,7 @@ export async function onRequest(context) {
         return new Response(JSON.stringify({ error: 'Missing path parameter' }), { status: 400 });
     }
 
-    const targetUrl = `https://asianctv.pages.dev${path}`;
+    const targetUrl = `https://asianctv.net${path}`;
 
     try {
         const rawRes = await fetch(targetUrl, {

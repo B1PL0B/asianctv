@@ -6,7 +6,7 @@ export async function onRequest(context) {
         return new Response(JSON.stringify({ error: 'Missing keyword parameter' }), { status: 400 });
     }
 
-    const targetUrl = `https://asianctv.pages.dev/search?type=movies&keyword=${encodeURIComponent(keyword)}`;
+    const targetUrl = `https://asianctv.net/search?type=movies&keyword=${encodeURIComponent(keyword)}`;
 
     try {
         const rawRes = await fetch(targetUrl, {

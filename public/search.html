@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- seo-meta-optimizer: 40 chars ✓ -->
+  <title>Search Asian Dramas & Movies – AsianCTV</title>
+  <meta name="description"
+    content="Search thousands of Korean, Chinese & Thai dramas on AsianCTV. Find your favourite drama with English subtitles. Fast, free, updated daily. ✓">
+  <!-- seo-fundamentals: noindex search results pages, follow links -->
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://asianctv.pages.dev/search">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AsianCTV">
+  <meta property="og:title" content="Search Asian Dramas & Movies – AsianCTV">
+  <meta property="og:description"
+    content="Search thousands of Korean, Chinese & Thai dramas with English subtitles on AsianCTV — fast, free, updated daily.">
+  <meta property="og:url" content="https://asianctv.pages.dev/search">
+  <meta property="og:image" content="https://asianctv.pages.dev/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Search Asian Dramas – AsianCTV">
+  <meta name="twitter:description"
+    content="Search thousands of Korean, Chinese & Thai dramas with English subtitles on AsianCTV.">
+  <meta name="twitter:image" content="https://asianctv.pages.dev/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/main.css">
+
+  <!-- BreadcrumbList schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://asianctv.pages.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Search",
+        "item": "https://asianctv.pages.dev/search"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="selection:bg-primary selection:text-white pb-20">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-[100] glass-navbar transition-all duration-300" id="main-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2 shrink-0">
+          <span class="text-2xl font-black tracking-tighter text-text uppercase italic">ASIAN<span class="text-primary truncate">CTV</span></span>
+        </a>
+
+        <!-- Desktop Search -->
+        <div class="hidden md:flex flex-1 max-w-md mx-8">
+          <div class="relative w-full group">
+            <input type="text" id="header-search-input" placeholder="SEARCH DRAMA, MOVIES..." 
+              class="search-input-header w-full">
+            <svg class="absolute left-3 top-2.5 w-4 h-4 text-text-dim/40 group-focus-within:text-primary transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="hidden md:flex items-center gap-8 shrink-0">
+          <a href="/" class="text-text-dim hover:text-text text-xs font-black uppercase tracking-widest transition-colors">Home</a>
+          <a href="/search" class="text-text-dim hover:text-text text-xs font-black uppercase tracking-widest transition-colors">Explorer</a>
+          <a href="/watchlist.html" class="relative group text-text-dim hover:text-text text-xs font-black uppercase tracking-widest transition-colors flex items-center gap-2">
+              MY LIST
+              <span class="watchlist-count hidden px-1.5 py-0.5 bg-primary text-white text-[9px] rounded-full scale-75">0</span>
+          </a>
+        </div>
+
+        <!-- Mobile Controls -->
+        <div class="flex md:hidden items-center gap-4">
+            <button id="mobile-search-toggle" class="text-text-dim hover:text-primary transition-colors pr-2 border-r border-white/10" aria-label="Toggle search">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </button>
+            <button id="mobile-menu-toggle" class="text-text-dim hover:text-primary transition-colors" aria-label="Toggle menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Mobile Expandable Search Bar -->
+    <div id="mobile-search-bar" class="hidden md:hidden px-4 pb-4 animate-[fade-in_0.3s_ease-out]">
+        <input type="text" id="mobile-header-search-input" placeholder="SEARCH..." 
+          class="search-input-header w-full">
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-background/95 backdrop-blur-2xl border-b border-white/10 animate-[fade-in_0.3s_ease-out]">
+        <div class="px-4 py-6 space-y-4">
+            <a href="/" class="block text-text font-black uppercase tracking-widest text-sm">Home</a>
+            <a href="/search" class="block text-text font-black uppercase tracking-widest text-sm">Explorer</a>
+            <a href="/watchlist.html" class="flex items-center justify-between text-text font-black uppercase tracking-widest text-sm">
+                MY LIST
+                <span class="watchlist-count hidden px-2 py-0.5 bg-primary text-white text-[10px] rounded-full">0</span>
+            </a>
+        </div>
+    </div>
+  </nav>
+
+  <!-- Search Header -->
+  <div class="bg-background pt-32 pb-16 border-b border-white/5">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 id="search-page-heading" class="text-3xl md:text-5xl font-black text-text mb-8 text-center tracking-tighter uppercase">
+        FIND YOUR <span class="text-primary">DRAMA</span>
+      </h1>
+      <form action="/search" method="get" class="relative group" role="search">
+        <label for="search-input" class="sr-only">Search for dramas, tags, characters</label>
+        <input id="search-input" type="text" name="keyword" autocomplete="off"
+          placeholder="Type to search..."
+          class="w-full bg-surface/50 border border-white/5 rounded-2xl py-5 px-8 text-lg md:text-xl text-text focus:outline-none focus:border-primary/50 transition-all placeholder:text-text-dim/30 shadow-2xl">
+        <button type="submit" class="absolute right-4 top-4 p-2 text-text-dim hover:text-primary transition-colors"
+          aria-label="Search">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Search Results -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="main-content">
+    <h2 id="search-title" class="hidden">Results</h2>
+    <div id="search-results" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 md:gap-6"
+      aria-label="Search results">
+      <!-- loading state handled in JS -->
+    </div>
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-24 py-12 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-text-dim text-xs font-medium uppercase tracking-[0.2em]">
+    <p>&copy; 2026 AsianCTV — Premium Asian Stream.</p>
+    <nav aria-label="Footer navigation" class="flex gap-10 mt-6 md:mt-0">
+      <a href="/" class="hover:text-primary transition-colors">Home</a>
+      <a href="/search" class="hover:text-primary transition-colors">Search</a>
+      <a href="#" class="hover:text-primary transition-colors">DMCA</a>
+    </nav>
+  </footer>
+
+  <script src="/js/nav.js"></script>
+  <script src="/js/search.js"></script>
+  <script>
+    // seo-meta-optimizer: Dynamic title update once keyword is known
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const kw = params.get('keyword');
+      if (kw) {
+        document.title = `Search: "${kw}" – AsianCTV`;
+        const h1 = document.getElementById('search-page-heading');
+        if (h1) h1.textContent = `Search results for "${kw}"`;
+      }
+    })();
+  </script>
+</body>
+
+</html>

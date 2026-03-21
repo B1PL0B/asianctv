@@ -1,0 +1,29 @@
+{
+  "name": "cloudflare-scraper",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/B1PL0B/asianctv#readme",
+  "bugs": {
+    "url": "https://github.com/B1PL0B/asianctv/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/B1PL0B/asianctv.git"
+  },
+  "license": "ISC",
+  "author": "B1PL0B",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./public/css/main.css --minify",
+    "dev": "wrangler pages dev public --live-reload"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "node-html-parser": "^7.0.2",
+    "tailwindcss": "^4.2.1",
+    "wrangler": "^4.68.1"
+  }
+}

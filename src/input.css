@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #3B82F6;
+    --color-secondary: #1D4ED8;
+    --color-accent: #FB923C;
+    --color-accent-dark: #EA580C;
+    --color-background: #000000;
+    --color-surface: #0A0A0A;
+    --color-surface-hover: #171717;
+    --color-text: #F8FAFC;
+    --color-text-dim: #94A3B8;
+    --color-border: rgba(255, 255, 255, 0.05);
+    --color-glass: rgba(255, 255, 255, 0.03);
+
+    --font-sans: 'Inter', sans-serif;
+
+    --animate-fade-in: fade-in 0.5s ease-out forwards;
+    --animate-scale-up: scale-up 0.3s ease-out forwards;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-up {
+    from { transform: scale(0.98); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@layer base {
+    body {
+        @apply bg-background text-text font-sans antialiased text-sm md:text-base;
+    }
+}
+
+@layer utilities {
+    .glass-panel {
+        @apply bg-surface/60 backdrop-blur-2xl border border-white/5 shadow-2xl;
+    }
+
+    .glass-navbar {
+        @apply bg-background/60 backdrop-blur-2xl border-b border-white/5;
+    }
+
+    .search-input-header {
+        @apply bg-white/5 border border-white/10 rounded-xl py-2 px-10 text-xs font-bold tracking-widest uppercase focus:outline-none focus:border-primary/50 transition-all placeholder:text-text-dim/40 hover:bg-white/10;
+    }
+
+    .gradient-text {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+    }
+
+    .btn-primary {
+        @apply bg-gradient-to-br from-accent to-accent-dark text-white rounded-xl font-black transition-all duration-300 px-8 py-3.5 hover:brightness-110 active:scale-95 shadow-xl shadow-accent/10 uppercase tracking-widest;
+    }
+
+    .btn-secondary {
+        @apply bg-white/5 text-text border border-white/5 rounded-xl font-black transition-all duration-300 px-8 py-3.5 hover:bg-white/10 active:scale-95 uppercase tracking-widest;
+    }
+
+    .card-hover {
+        @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(37,99,235,0.25)];
+    }
+}
